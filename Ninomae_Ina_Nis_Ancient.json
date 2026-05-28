@@ -1,0 +1,12 @@
+{
+  "id": "NinomaeInaNisAncient",
+  "name": "Ninomae Ina'Nis Ancient",
+  "author": "fox (@foxthor on discord)",
+  "description": "Mod adding Ninomae Ina'Nis from Hololive EN Gen 1 as an Ancient.",
+  "version": "v0.0.1",
+  "has_pck": true,
+  "has_dll": true,
+  "dependencies": [{"id": "BaseLib", "min_version": "3.1.7"}],
+  "min_game_version": "0.105.0",
+  "affects_gameplay": true
+}
